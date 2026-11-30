@@ -4,7 +4,7 @@
 
 | Target | Purpose | Source | Deployment |
 |---|---|---|---|
-| `lawn-a-mercy` | Private clients, jobs, invoices, schedules, photos | `C:/trio/Projects/lawn_a_mercy` | pc-black `:4080`, systemd `lawn-care` |
+| `lawn-a-mercy` | Private clients, jobs, invoices, schedules, photos | separate private repository | private host, never public |
 | `lawn-a-mercy-public` | Public marketing, services, social links, approved work catalog | this repository | GitHub Pages from `scasimir2021/lawn-a-mercy:main` |
 
 Ambiguous words must not cross the boundary. Website, social, SEO, gallery,
@@ -24,7 +24,7 @@ dashboard, private manager, or customer database.
 ## Trio Change UI flow
 
 1. Choose **Improve → Lawn public site** in Quick Steer.
-2. Trio dispatches Codex on dev-desktop with this repo as project root.
+2. Trio dispatches a coding agent with this repo as project root.
 3. Worker edits only this repo and validates locally without committing.
 4. Worker does **not** commit or push.
 5. Apps → Publish shows exact pending files and revision.

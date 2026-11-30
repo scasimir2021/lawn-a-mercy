@@ -5,11 +5,10 @@ the internal Lawn-A-Mercy manager.
 
 ## Identity and boundaries
 
-- Public source: `C:/trio/Projects/lawn_a_mercy_public`
 - Public repo: `scasimir2021/lawn-a-mercy`, branch `main`
 - Live URL: `https://scasimir2021.github.io/lawn-a-mercy/`
-- Internal manager source: `C:/trio/Projects/lawn_a_mercy`
-- Internal live app: pc-black `:4080`, systemd `lawn-care`
+- The private Lawn-A-Mercy manager (clients, jobs, invoices, schedules, photos)
+  is a separate private app and repository. Nothing from it belongs here.
 
 Never read or copy internal clients, addresses, invoices, notes, schedules,
 database files, or customer photos into this repository. A portfolio image may
